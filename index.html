@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Registration Form</title>
+</head>
+<body>
+
+  <h1>Create an Account</h1>
+
+  <form id="registration-form" action="/submit-registration" method="POST">
+    <fieldset>
+      <legend>Personal Information</legend>
+      <p>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Write your full name" required>
+      </p>
+
+      <p>
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required>
+      </p>
+
+      <p>
+        <label for="password">Password (min 8 characters):</label><br>
+        <input type="password" id="password" name="password" minlength="8" required>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <p class="form-actions">
+      <a href="profile.html" class="btn-register">Register</a>
+    </p>
+  </form>
+
+</body>
+</html>
